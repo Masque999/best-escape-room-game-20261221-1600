@@ -1,0 +1,15 @@
+/* The Night Archivist: one moonlit room, centred on a dark page. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #070b12; height: 100%; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, "Times New Roman", serif; color: #e8ddc4;
+  background: radial-gradient(1200px 700px at 50% 38%, #14202e 0%, #070b12 70%);
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#room {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px #2c3a48;
+  cursor: default; user-select: none; -webkit-user-select: none;
+}
+#fallback { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
